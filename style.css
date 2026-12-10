@@ -16,6 +16,17 @@ body {
     padding: 40px 20px 20px;
 }
 
+html.js-enabled section {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+html.js-enabled section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 .container {
     max-width: 1000px;
     margin: 0 auto 30px;
@@ -75,6 +86,42 @@ p {
 .feature-grid article:hover {
     transform: translateY(-4px);
     box-shadow: 0 12px 24px rgba(37, 99, 235, 0.12);
+}
+
+.feature-grid article.is-active {
+    border-left-color: #172554;
+    background: #dbeafe;
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.16);
+}
+
+.back-to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #172554;
+    box-shadow: 0 8px 20px rgba(30, 64, 175, 0.28);
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.back-to-top.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
 }
 
 .developer p + p {
