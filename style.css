@@ -88,6 +88,11 @@ p {
     box-shadow: 0 12px 24px rgba(37, 99, 235, 0.12);
 }
 
+.feature-grid article:focus-visible {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 3px;
+}
+
 .feature-grid article.is-active {
     border-left-color: #172554;
     background: #dbeafe;
